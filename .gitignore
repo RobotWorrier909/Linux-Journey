@@ -1,0 +1,32 @@
+# Editor / OS noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Temporary and generated files
+*.log
+*.tmp
+.cache/
+
+# VM disks and firmware state — never commit these
+*.qcow2
+*.qcow
+*.raw
+*.vdi
+*.vmdk
+*.vhd
+*.vhdx
+OVMF_VARS.fd
+
+# Local secrets / credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa
+id_ed25519
