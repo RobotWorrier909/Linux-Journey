@@ -1,10 +1,12 @@
 <div align="center">
 
-# 🐧 LINUX JOURNEY
+<img src="assets/overworld-expedition.svg" alt="Minecraft overworld expedition landscape" width="100%"/>
+
+# LINUX JOURNEY
 
 ### A hands-on expedition through the layers of Linux.
 
-`BIOMES` · `SYSTEMS` · `EXPERIMENTS` · `DISCOVERIES`
+`OVERWORLD` · `SYSTEMS` · `EXPERIMENTS` · `DISCOVERIES`
 
 [![Platform](https://img.shields.io/badge/platform-Linux-1793D1?style=for-the-badge&logo=linux&logoColor=white)](https://www.linux.org/)
 [![Focus](https://img.shields.io/badge/focus-Systems%20%26%20OS-73D7B2?style=for-the-badge)](#direction)
