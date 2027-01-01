@@ -2,9 +2,9 @@
 
 # 🐧 LINUX JOURNEY
 
-### A hands-on record of exploring, understanding and building with Linux.
+### A hands-on expedition through the layers of Linux.
 
-`EXPERIMENTS` · `CONFIGURATION` · `TROUBLESHOOTING` · `PROGRESS`
+`BIOMES` · `SYSTEMS` · `EXPERIMENTS` · `DISCOVERIES`
 
 [![Platform](https://img.shields.io/badge/platform-Linux-1793D1?style=for-the-badge&logo=linux&logoColor=white)](https://www.linux.org/)
 [![Focus](https://img.shields.io/badge/focus-Systems%20%26%20OS-73D7B2?style=for-the-badge)](#direction)
