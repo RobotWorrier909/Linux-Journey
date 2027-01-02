@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/overworld-expedition.svg" alt="Minecraft overworld expedition landscape" width="100%"/>
+<img src="https://raw.githubusercontent.com/RobotWorrier909/RobotWorrier909/main/assets/Linux%20Journey_%20Arch%20Workshop%20at%20Sunset.png" alt="Minecraft overworld expedition landscape" width="100%"/>
 
 # LINUX JOURNEY
 
